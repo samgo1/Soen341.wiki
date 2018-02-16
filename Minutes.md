@@ -42,7 +42,7 @@ Discussed:<br/>
 This meeting intended to be a follow up on the progression for the members. After tackling the tasks, for the first week of the sprint, we wanted to meet to see if we were on the right path. Implementing certain features such as the navigation bar and the front page allowed us to test give feedback to one another to see. Later, we talked about how different pages should look like and adjustments to make on the question page, front page, navigation bar and user panel.<br/>
 
 
-<br/>********Feb 9********
+<br/>********Feb 9********<br/>
 Meeting Duration: 10 minutes.<br/>
 Type: In person.<br/>
 Note: TA meeting with everyone present except Jeffrey (due to interview).<br/>
