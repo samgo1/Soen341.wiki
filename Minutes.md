@@ -1,0 +1,63 @@
+# Team Meeting Minutes
+
+## Sprint 1<br/>
+********Feb 1********<br/>
+
+Meeting Duration: 1 hour.<br/>
+Type: In person.<br/>
+Note: All members were present.
+
+Discussed:<br/>
+We went through the getting started tutorial of ruby on rails. We discussed the different issues members came across during the setting up process and how to overcome such difficulties. We also split the tasks on the upcoming sprint.<br/>
+
+<br/>********Feb 2********
+
+Meeting Duration: 20 minutes.<br/>
+Type: In person.<br/>
+Note: TA meeting with all members present.<br/>
+
+Discussed:<br/>
+This meeting was an evaluation on the current standing of our GitHub structure and the front end implementaion. We were missing important points such as following the scrum process of writing stories then breaking those stories up into various tasks. Also, We didn't follow the structure of fully developing the front end (without any functionalities). He also commented on the lack of minutes as well as the small contributions from the the team members.<br/>
+
+
+## Sprint 2 ##
+
+********Feb 5********<br/>
+
+Meeting Duration: 1H30.<br/>
+Type: Discord.<br/>
+Note: All members were present.<br/>
+
+Discussed:<br/>
+Taking the comments the TA gave us during the meeting, we wanted to have a different way of approaching the project. We shared ideas such as adding a navigation bar, a user panel, a home page and questions page. We later spent the remaining time sketching how the website will appear in terms of positioning routing and so on. Finally, we split the tasks for sprint 2.<br/>
+
+
+<br/>********Feb 8********
+
+Meeting Duration: 1H30.<br/>
+Type: In person.<br/>
+Note: All members were present except thierry (Due to class).<br/>
+
+Discussed:<br/>
+This meeting intended to be a follow up on the progression for the members. After tackling the tasks, for the first week of the sprint, we wanted to meet to see if we were on the right path. Implementing certain features such as the navigation bar and the front page allowed us to test give feedback to one another to see. Later, we talked about how different pages should look like and adjustments to make on the question page, front page, navigation bar and user panel.<br/>
+
+
+<br/>********Feb 9********
+Meeting Duration: 10 minutes.<br/>
+Type: In person.<br/>
+Note: TA meeting with everyone present except Jeffrey (due to interview).<br/>
+
+Discussed:<br/>
+The TA went through the core features that we need to include for sprint 2 such as: voting on a question, posting a question, deleting a question/answer, creating an account and have the ability to show a person signing in.
+<br/>
+
+
+<br/>********Feb 15********
+Meeting Duration: 1H30.<br/>
+Type: In person.<br/>
+Note: Everyone present<br/>
+
+Discussed:<br/>
+We went through every member's progress in their respective parts. introduced slight modification such as how creating a helper function where we can acquire the information of a user to be able to used in different parts such as the user panel. Then we started planning the features to be added for sprint 3.<br/>
+
+
