@@ -60,4 +60,13 @@ Note: Everyone present<br/>
 Discussed:<br/>
 We went through every member's progress in their respective parts. introduced slight modification such as how creating a helper function where we can acquire the information of a user to be able to used in different parts such as the user panel. Then we started planning the features to be added for sprint 3.<br/>
 
+## Sprint 3 ##
 
+********Feb 19********<br/>
+
+Meeting Duration: 3 hours.<br/>
+Type: In person.<br/>
+Note: Some members were absent (Reading week).<br/>
+
+Discussed:<br/>
+To be updated shortly.<br/>
