@@ -43,6 +43,7 @@ This meeting intended to be a follow up on the progression for the members. Afte
 
 
 <br/>********Feb 9********<br/>
+
 Meeting Duration: 10 minutes.<br/>
 Type: In person.<br/>
 Note: TA meeting with everyone present except Jeffrey (due to interview).<br/>
@@ -53,6 +54,7 @@ The TA went through the core features that we need to include for sprint 2 such 
 
 
 <br/>********Feb 15********
+
 Meeting Duration: 1H30.<br/>
 Type: In person.<br/>
 Note: Everyone present<br/>
@@ -69,4 +71,23 @@ Type: In person.<br/>
 Note: Some members were absent (Reading week).<br/>
 
 Discussed:<br/>
-To be updated shortly.<br/>
+This meeting consisted of breaking down the tasks and issues to be implemented during the course of sprint 3. This included how to make the user panel more informative for the user, restricting accesses to users when appropriate and what should be on the profile page. The discussion then turned to Travis CI and what needed to be cleaned up from the previous sprint (such as the CSS bugs).<br/>
+
+<br/>********Mar 2nd********<br/>
+
+Meeting Duration: 10 minutes.<br/>
+Type: In person.<br/>
+Note: TA meeting with everyone present.<br/>
+
+Discussed:<br/>
+The TA and the group discussed what remains to be done before the sprint 3 deadline. The discussions mostly centred around document-driven tasks such as task breakdown, coding styles, story description and points. The TA also clarified the architectural component of making a block diagram that is consistent with the code.
+<br/>
+
+<br/>********Mar 8********<br/>
+
+Meeting Duration: 30 minutes.<br/>
+Type: In person.<br/>
+Note: Everyone present.<br/>
+
+Discussed:<br/>
+This meeting mainly focused on establishing a common CSS workflow for everyone to ensure the stylings used by each individual don't conflict with each other and as well as with the bootstrap default settings to prevent unexpected formatting issues. We also had some preliminary discussions about what issues to open for sprint 4 and what core features we should base our presentation on.  <br/>
