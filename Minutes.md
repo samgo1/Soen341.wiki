@@ -117,7 +117,7 @@ This meeting consisted mostly of discussions about the documentations requiremen
 
 <br/>********Mar 16th********<br/>
 
-Meeting Duration: 5 minutes.<br/>
+Meeting Duration: 10 minutes.<br/>
 Type: In person.<br/>
 Note: Scrum meeting with everyone present.<br/>
 
