@@ -119,7 +119,7 @@ This meeting consisted mostly of discussions about the documentations requiremen
 
 Meeting Duration: 5 minutes.<br/>
 Type: In person.<br/>
-Note: Scrum meeting everyone present.<br/>
+Note: Scrum meeting with everyone present.<br/>
 
 Discussed:<br/>
 After the meeting with the TA, the group had a short scrum meeting to discuss the tasks that need to be completed for sprint 4 and how to proceed about completing them. It was decided that the best option would be to self-assign the tasks right then and there as that would allow us to get started right away and everyone could pick what they're comfortable with. 
