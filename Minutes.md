@@ -91,3 +91,36 @@ Note: Everyone present.<br/>
 
 Discussed:<br/>
 This meeting mainly focused on establishing a common CSS workflow for everyone to ensure the stylings used by each individual don't conflict with each other and as well as with the bootstrap default settings to prevent unexpected formatting issues. We also had some preliminary discussions about what issues to open for sprint 4 and what core features we should base our presentation on.  <br/>
+
+
+<br/>********Mar 9th********<br/>
+
+Meeting Duration: 10 minutes.<br/>
+Type: In person.<br/>
+Note: TA meeting with everyone present.<br/>
+
+Discussed:<br/>
+The TA gave feedback to the group about the sprint 3 project implementations such as the voting system. As well as informing us that the biggest thing missing was the user story points and why we should not keep neglecting it. We were also told to have more issues open to show what we have in mind for sprint 4. The meeting ended with the TA reinforcing us to have more rigorous documentations for the following sprint.
+<br/>
+
+## Sprint 4 ##
+
+<br/>********Mar 16th********<br/>
+
+Meeting Duration: 10 minutes.<br/>
+Type: In person.<br/>
+Note: TA meeting with everyone present.<br/>
+
+Discussed:<br/>
+This meeting consisted mostly of discussions about the documentations requirements and what they specifically entailed. The TA explained what we are to submit via the burn down chart, how refactoring should be done to be compatible with the coding style we chose and how we need to keep using (and passing) travis-testing.
+<br/>
+
+<br/>********Mar 16th********<br/>
+
+Meeting Duration: 5 minutes.<br/>
+Type: In person.<br/>
+Note: Scrum meeting everyone present.<br/>
+
+Discussed:<br/>
+After the meeting with the TA, the group had a short scrum meeting to discuss the tasks that need to be completed for sprint 4 and how to proceed about completing them. It was decided that the best option would be to self-assign the tasks right then and there as that would allow us to get started right away and everyone could pick what they're comfortable with. 
+<br/>
